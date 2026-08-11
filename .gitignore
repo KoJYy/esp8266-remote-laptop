@@ -1,0 +1,23 @@
+# Arduino build
+build/
+*.elf
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
